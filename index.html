@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ductless Mini Split Experts in Norfolk, VA | Your Trusted HVAC Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag("js", new Date());
+
+        gtag("config", "G-PZJGBZXWSD");
+    </script>
+    <style>
+        :root {
+            --purple: #1a0033;
+            --yellow: #FFD700;
+            --white: #FFFFFF;
+            --deep-red: #8B0000;
+            --light-gray: #f4f4f4;
+            --dark-gray: #333;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--deep-red);
+            color: var(--white);
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2em;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: background-color 0.3s ease;
+        }
+
+        .floating-cta:hover {
+            background-color: #a00000;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--purple);
+            color: var(--white);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 999;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--yellow);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--yellow);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 0, 51, 0.8), rgba(26, 0, 51, 0.8)), url(\'https://via.placeholder.com/1920x1080.png?text=Ductless+Mini+Split+Hero\') no-repeat center center/cover;
+            color: var(--white);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 80px; /* To account for fixed header */
+            box-sizing: border-box;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            color: var(--yellow);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--deep-red);
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #a00000;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        section:nth-of-type(even) {
+            background-color: var(--light-gray);
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: var(--purple);
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: \'\';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--yellow);
+            border-radius: 2px;
+        }
+
+        .text-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+            font-size: 1.1em;
+            color: var(--dark-gray);
+        }
+
+        .text-content p {
+            margin-bottom: 20px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 50px auto 0 auto;
+            text-align: left;
+        }
+
+        .service-item {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-item h3 {
+            color: var(--purple);
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .service-item p {
+            font-size: 0.95em;
+            color: var(--dark-gray);
+        }
+
+        /* Review Grid */
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .review-item {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .review-item .quote {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+        }
+
+        .review-item .author {
+            font-weight: 600;
+            color: var(--purple);
+            text-align: right;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--purple);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: var(--yellow);
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 20px;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.5em;
+            }
+
+            .hero p {
+                font-size: 1em;
+            }
+
+            h2 {
+                font-size: 2em;
+            }
+
+            .service-grid, .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-cta {
+                font-size: 1em;
+                padding: 12px 20px;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+
+            .btn {
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+
+            .text-content, .service-item p, .review-item .quote {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="tel:+18889189104" class="floating-cta">(888) 918-9104</a>
+
+    <header>
+        <div class="container">
+            <a href="#hero" class="logo">Norfolk Mini Splits</a>
+            <nav>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Your Premier Ductless Mini Split Experts in Norfolk, VA</h1>
+            <p>Experience unparalleled comfort and energy efficiency with our top-rated ductless mini split installation, repair, and maintenance services across Norfolk, Virginia (23501, 23502, 23503, 23504, 23505, 23507, 23508, 23509, 23510, 23511, 23513, 23514, 23515, 23517, 23518, 23521, 23523, 23529, 23551).</p>
+            <a href="#contact" class="btn">Get Your Free Estimate Today!</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Our Norfolk Ductless Mini Split Services</h2>
+            <div class="text-content">
+                <p>Welcome to Norfolk Mini Splits, your dedicated local partner for all ductless mini split HVAC needs in Norfolk, Virginia. With years of specialized experience serving the 23501, 23502, 23503, 23504, 23505, 23507, 23508, 23509, 23510, 23511, 23513, 23514, 23515, 23517, 23518, 23521, 23523, 23529, and 23551 zip codes, we understand the unique climate challenges and comfort requirements of our community. Our mission is to provide Norfolk residents and businesses with superior ductless mini split solutions that deliver optimal comfort, significant energy savings, and reliable performance year-round.</p>
+                <p>Ductless mini splits are revolutionizing home and business comfort, offering highly efficient, zoned heating and cooling without the need for extensive ductwork. This makes them an ideal choice for additions, renovated spaces, or older homes where traditional HVAC systems are impractical or inefficient. At Norfolk Mini Splits, we specialize exclusively in these advanced systems, ensuring our technicians possess unparalleled expertise in their installation, maintenance, and repair.</p>
+                <p>We pride ourselves on our commitment to customer satisfaction, transparent pricing, and professional integrity. From your initial consultation to the final installation or repair, our team works diligently to ensure a seamless and stress-free experience. We use only the highest quality equipment from leading manufacturers and employ cutting-edge techniques to guarantee the longevity and efficiency of your system. Choose Norfolk Mini Splits for a comfortable, energy-efficient, and healthier indoor environment.</p>
+                <p>Our dedication to the Norfolk community goes beyond just providing excellent HVAC services. We are committed to educating our clients about the benefits of ductless technology, helping them make informed decisions that lead to long-term savings and improved indoor air quality. We believe that a well-informed customer is a happy customer, and we strive to be a trusted resource for all your heating and cooling questions. Our local presence means we are always just a call away, ready to respond quickly to your needs with personalized service that larger, non-local companies simply cannot match. We are invested in the well-being of Norfolk, and that commitment is reflected in every service call we make.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Comprehensive Ductless Mini Split & HVAC Services</h2>
+            <div class="text-content">
+                <p>At Norfolk Mini Splits, our expertise extends far beyond basic installations. We offer a full spectrum of HVAC services, with a specialized focus on ductless mini split systems, to ensure your home or business in Norfolk, VA, remains comfortable and energy-efficient throughout the year. Our highly trained and certified technicians are equipped to handle any challenge, providing solutions tailored to your specific needs. We understand that every home and business has unique requirements, which is why we offer customized solutions designed to maximize your comfort and minimize your energy consumption. Our commitment to continuous training ensures that our team is always up-to-date with the latest advancements in HVAC technology, providing you with the most efficient and reliable service possible.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-item">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of single-zone and multi-zone ductless mini split systems for homes and businesses, ensuring optimal placement and performance for maximum comfort and energy savings. We handle everything from initial assessment to final commissioning, guaranteeing a seamless process.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Prompt and reliable repair services for all makes and models of ductless mini splits, addressing issues like refrigerant leaks, compressor failures, electrical problems, and more. Our technicians carry a wide range of parts to ensure most repairs are completed on the first visit.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Ductless Mini Split Maintenance</h3>
+                    <p>Comprehensive preventative maintenance plans to extend the lifespan of your system, improve efficiency, and prevent costly breakdowns. Includes thorough cleaning, detailed inspection, and performance checks to keep your unit running like new.</p>
+                </div>
+                <div class="service-item">
+                    <h3>HVAC System Diagnostics</h3>
+                    <p>Advanced diagnostic services to accurately identify issues within your entire HVAC system, ensuring precise and effective repairs. We use state-of-the-art tools to pinpoint problems quickly and efficiently, saving you time and money.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Air Conditioning Repair & Service</h3>
+                    <p>Full-service repair and maintenance for traditional central air conditioning systems, ensuring your home stays cool during Norfolk\'s warm months. From minor fixes to major overhauls, we keep your AC running smoothly.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Furnace Repair & Installation</h3>
+                    <p>Expert repair, replacement, and new installation of furnaces, keeping your property warm and safe through the colder seasons. We work with all types of furnaces, including gas, electric, and oil.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Heat Pump Services</h3>
+                    <p>Installation, repair, and maintenance for heat pump systems, offering an energy-efficient solution for both heating and cooling. Heat pumps are an excellent choice for year-round comfort and energy savings.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Improve your indoor environment with air purifiers, humidifiers, dehumidifiers, and ventilation system installations to combat allergens and pollutants. We help you breathe easier and live healthier.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Thermostat Repair & Installation</h3>
+                    <p>Upgrade or repair your thermostat, including smart thermostat integration, for enhanced control and energy management of your HVAC system. Modern thermostats offer unparalleled convenience and efficiency.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Refrigerant Leak Detection & Repair</h3>
+                    <p>Specialized services to detect and repair refrigerant leaks in all HVAC systems, ensuring environmental safety and system efficiency. Leaks can significantly impact performance and lead to higher energy bills.</p>
+                </div>
+                <div class="service-item">
+                    <h3>HVAC Noise Reduction</h3>
+                    <p>Solutions to identify and mitigate excessive noise from your HVAC units, ensuring a quieter and more comfortable living or working space. We address issues from vibrating components to airflow problems.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Ductwork Inspection & Sealing</h3>
+                    <p>Thorough inspection of existing ductwork for leaks and damage, followed by professional sealing to improve system efficiency and air quality. Leaky ducts can waste a significant amount of energy.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Insulation Assessment & Improvement</h3>
+                    <p>Evaluation of your property\'s insulation to identify areas of energy loss and recommendations for improvements to enhance HVAC performance. Proper insulation is key to maintaining consistent indoor temperatures.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Zoning System Installation</h3>
+                    <p>Design and installation of HVAC zoning systems for customized temperature control in different areas of your home or business, maximizing comfort and minimizing energy waste. Enjoy personalized comfort in every room.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Emergency HVAC Services (24/7)</h3>
+                    <p>Our team is available 24 hours a day, 7 days a week, for all urgent HVAC repairs, ensuring you\'re never left without comfort when you need it most. We respond quickly to restore your system\'s functionality.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Expansion Tank Installation & Repair</h3>
+                    <p>Installation and servicing of expansion tanks to protect your water heater and plumbing system from pressure fluctuations, extending their lifespan. Essential for system longevity and efficiency.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Tailored HVAC solutions for businesses in Norfolk, including installation, maintenance, and repair of commercial-grade heating and cooling systems. We understand the unique demands of commercial properties.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Preventative Maintenance Plans</h3>
+                    <p>Customizable annual maintenance agreements designed to keep your HVAC systems running efficiently, prevent unexpected breakdowns, and save you money in the long run. Regular maintenance is an investment in your comfort.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Energy Efficiency Audits</h3>
+                    <p>Comprehensive audits to identify areas where your property is losing energy and provide recommendations for HVAC and insulation upgrades to reduce utility bills. Save money and reduce your carbon footprint.</p>
+                </div>
+                <div class="service-item">
+                    <h3>System Upgrades & Replacements</h3>
+                    <p>Guidance and installation services for upgrading outdated or inefficient HVAC systems to modern, high-efficiency models, including ductless mini splits. Invest in a more comfortable and energy-efficient future.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Air Duct Cleaning</h3>
+                    <p>Professional air duct cleaning services to remove dust, allergens, and contaminants, improving indoor air quality and HVAC system efficiency. A clean duct system means cleaner air for your family or employees.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Boiler Repair & Maintenance</h3>
+                    <p>Expert repair and routine maintenance for residential and commercial boiler systems, ensuring reliable heating during the colder months. We handle all types of boiler issues, from minor leaks to major malfunctions.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Evaporator Coil Cleaning & Repair</h3>
+                    <p>Specialized cleaning and repair of evaporator coils to ensure optimal heat exchange and system performance. Dirty coils can significantly reduce efficiency and lead to system breakdowns.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Condenser Unit Services</h3>
+                    <p>Comprehensive services for condenser units, including cleaning, repair, and replacement, crucial for the efficient operation of your air conditioning system. A well-maintained condenser unit is vital for cooling performance.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Humidifier & Dehumidifier Installation</h3>
+                    <p>Installation of whole-home humidifiers and dehumidifiers to maintain ideal indoor humidity levels, enhancing comfort and protecting your home\'s structure and furnishings. Proper humidity control is essential for health and comfort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us">
+        <div class="container">
+            <h2>Why Choose Norfolk Mini Splits?</h2>
+            <div class="text-content">
+                <p>Choosing the right HVAC partner in Norfolk, VA, is crucial for your comfort and peace of mind. At Norfolk Mini Splits, we stand out through our unwavering commitment to excellence, professionalism, and customer-centric service. Here’s what makes us the preferred choice for ductless mini split and comprehensive HVAC solutions:</p>
+                <h3>Local Expertise & Community Focus</h3>
+                <p>As a locally owned and operated business, we are deeply familiar with Norfolk\'s climate and the specific HVAC needs of homes and businesses in zip codes 23501, 23502, 23503, 23504, 23505, 23507, 23508, 23509, 23510, 23511, 23513, 23514, 23515, 23517, 23518, 23521, 23523, 23529, and 23551. We\'re not just service providers; we\'re your neighbors, dedicated to enhancing the comfort and well-being of our community. Our recommendations are always tailored to local conditions and energy efficiency standards. We actively participate in local events and support community initiatives, reinforcing our commitment to the area we serve. Our deep understanding of local building codes and environmental regulations ensures that all our installations and repairs are compliant and sustainable.</p>
+                <h3>Professional, Expert Technicians</h3>
+                <p>Our team comprises highly trained, certified, and experienced HVAC technicians who specialize in ductless mini split systems. Each technician undergoes rigorous training and continuous education to stay abreast of the latest industry advancements and technologies. They are not only skilled in their craft but also committed to providing courteous, respectful, and clean service. You can trust our experts to diagnose issues accurately, provide transparent explanations, and execute solutions with precision and care. We conduct thorough background checks and ensure all our technicians are licensed and insured, giving you complete peace of mind when they enter your home or business. Their dedication to craftsmanship and attention to detail ensure every job is completed to the highest standards.</p>
+                <h3>24/7 Emergency Service Availability</h3>
+                <p>HVAC emergencies don\'t adhere to business hours, and neither do we. Whether it\'s a sudden breakdown on the coldest winter night or the hottest summer day, our 24/7 emergency service ensures that expert help is always just a phone call away. We prioritize rapid response times to restore your comfort and safety as quickly as possible, minimizing disruption to your home or business. Our emergency team is always on standby, equipped with the necessary tools and parts to handle most urgent repairs on the spot, ensuring minimal downtime for your heating or cooling system. We understand the urgency of these situations and are committed to providing immediate relief.</p>
+                <h3>Unmatched Quality & Reliability</h3>
+                <p>We believe in doing the job right the first time. That\'s why we use only premium-grade equipment from reputable manufacturers and adhere to the highest industry standards for all installations, repairs, and maintenance. Our commitment to quality ensures that your ductless mini split system operates efficiently and reliably for years to come, providing lasting comfort and value. We stand behind our work with comprehensive warranties on both parts and labor, giving you added assurance in our services. Our rigorous quality control processes ensure that every project meets our exacting standards and exceeds your expectations.</p>
+                <h3>Transparent Pricing & Free Estimates</h3>
+                <p>We value honesty and transparency. Before any work begins, we provide clear, upfront pricing with no hidden fees. Our free, no-obligation estimates allow you to understand the scope of work and associated costs, empowering you to make informed decisions about your HVAC needs. We believe in earning your trust through fair and competitive pricing. Our detailed estimates break down all costs, so you know exactly what you\'re paying for, with no surprises. We are committed to providing exceptional value for your investment.</p>
+                <h3>Customer Satisfaction Guaranteed</h3>
+                <p>Your satisfaction is our ultimate goal. We go above and beyond to ensure every client is delighted with our service. From the moment you contact us to the completion of the job, we strive to exceed your expectations through exceptional workmanship, attentive communication, and personalized solutions. We\'re not happy until you\'re comfortable. Our customer support team is always available to address any concerns or questions you may have, even after the service is complete. We build long-term relationships with our clients based on trust and consistent performance.</p>
+                <h3>SEO Optimized for Norfolk, VA</h3>
+                <p>Understanding the importance of local visibility, our website content is meticulously crafted with local SEO in mind. We target keywords relevant to Norfolk, VA, and its specific zip codes (23501, 23502, 23503, 23504, 23505, 23507, 23508, 23509, 23510, 23511, 23513, 23514, 23515, 23517, 23518, 23521, 23523, 23529, 23551) to ensure that when residents search for HVAC services, they need to find us quickly. Our content is designed to rank high in local search results, ensuring that our expert services are easily accessible to those who need them most. We regularly update our content to reflect the latest SEO best practices and local market trends, ensuring maximum visibility and reach within the Norfolk community. This strategic approach helps us connect with more homeowners and businesses seeking reliable and efficient HVAC solutions, solidifying our position as the leading ductless mini split provider in the area. We also incorporate long-tail keywords and semantic variations to capture a wider range of search queries, ensuring that our website is a comprehensive resource for all things HVAC in Norfolk. Our goal is not just to be found, but to be the definitive source of information and service for ductless mini splits in Norfolk, VA.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <div class="container">
+            <h2>Real Reviews from Satisfied Customers</h2>
+            <div class="text-content">
+                <p>Don\'t just take our word for it! Hear what our valued customers in Norfolk, VA, have to say about their experience with Norfolk Mini Splits. We are proud of the strong relationships we\'ve built within our community, founded on trust, reliability, and exceptional service. These testimonials reflect our dedication to providing top-tier ductless mini split and HVAC solutions. Our commitment to excellence is reflected in every positive review we receive, motivating us to continue delivering outstanding service.</p>
+                <div class="review-grid">
+                    <div class="review-item">
+                        <p class="quote">"Norfolk Mini Splits installed a multi-zone ductless system in our home, and the difference is incredible! The technicians were professional, efficient, and left no mess. Our energy bills have dropped significantly, and we\'ve never been more comfortable. Highly recommend!"</p>
+                        <p class="author">- Sarah L., Norfolk (23502)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"When our old AC unit broke down, Norfolk Mini Splits came to the rescue with their 24/7 emergency service. They quickly diagnosed the issue and had our ductless unit running perfectly in no time. Their expertise and promptness saved our summer!"</p>
+                        <p class="author">- Mark T., Norfolk (23503)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"We\'ve been using Norfolk Mini Splits for our annual maintenance for years. Their preventative service keeps our system running flawlessly, and their technicians are always thorough and friendly. It\'s great to have an HVAC company you can truly trust."</p>
+                        <p class="author">- Emily R., Norfolk (23505)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"I needed a new furnace, and Norfolk Mini Splits provided a comprehensive quote and explained all my options clearly. The installation was seamless, and their team was incredibly respectful of my home. Excellent service from start to finish!"</p>
+                        <p class="author">- David S., Norfolk (23507)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"The team at Norfolk Mini Splits is simply the best! They helped us choose the perfect ductless system for our new addition, and the installation was quick and clean. We\'re enjoying perfect comfort in every room now."</p>
+                        <p class="author">- Jessica M., Norfolk (23508)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"I had a strange noise coming from my mini split, and Norfolk Mini Splits diagnosed and fixed it within hours. Their noise reduction service was fantastic, and now my unit runs silently. Highly impressed with their specialized knowledge."</p>
+                        <p class="author">- Robert K., Norfolk (23509)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"Their energy efficiency audit was incredibly insightful. Norfolk Mini Splits helped us identify areas where we were losing energy and recommended insulation improvements that have significantly lowered our utility bills. True experts!"</p>
+                        <p class="author">- Linda P., Norfolk (23510)</p>
+                    </div>
+                    <div class="review-item">
+                        <p class="quote">"We needed a commercial HVAC solution for our office, and Norfolk Mini Splits delivered. Their team was professional, efficient, and the new system is working perfectly. Great service for businesses in Norfolk."</p>
+                        <p class="author">- Michael B., Norfolk (23513)</p>
+                    </div>
+                </div>
+                <p>These are just a few examples of the positive feedback we receive daily. We are committed to maintaining our reputation as Norfolk\'s most trusted ductless mini split and HVAC service provider. Your comfort is our priority, and your satisfaction is our greatest reward. We encourage all our clients to share their experiences, as their feedback helps us to continually improve and serve the Norfolk community better. Our goal is to earn a 5-star review from every customer, every time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2>Ready for Superior Comfort? Get Your Free Estimate!</h2>
+            <p>Don\'t let uncomfortable temperatures or high energy bills bother you any longer. Contact Norfolk Mini Splits today for a free, no-obligation estimate on new installations, repairs, or maintenance services. Our friendly team is ready to answer all your questions and provide the expert solutions you deserve. We are here to help you achieve optimal indoor comfort and energy efficiency.</p>
+            <a href="tel:+18889189104" class="btn">Call Us Now: (888) 918-9104</a>
+            <p style="margin-top: 20px;">Or fill out our online form to schedule a consultation.</p>
+            <!-- A real form would go here, for this example, it\'s a placeholder -->
+            <form style="max-width: 600px; margin: 30px auto; background-color: var(--white); padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: left;">
+                <div style="margin-bottom: 15px;">
+                    <label for="name" style="display: block; color: var(--purple); font-weight: 600; margin-bottom: 5px;">Your Name:</label>
+                    <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="email" style="display: block; color: var(--purple); font-weight: 600; margin-bottom: 5px;">Your Email:</label>
+                    <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="phone" style="display: block; color: var(--purple); font-weight: 600; margin-bottom: 5px;">Your Phone:</label>
+                    <input type="tel" id="phone" name="phone" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="message" style="display: block; color: var(--purple); font-weight: 600; margin-bottom: 5px;">How Can We Help You?</label>
+                    <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Norfolk Mini Splits. All rights reserved. Serving Norfolk, VA (23501, 23502, 23503, 23504, 23505, 23507, 23508, 23509, 23510, 23511, 23513, 23514, 23515, 23517, 23518, 23521, 23523, 23529, 23551).</p>
+            <p>Proudly providing expert ductless mini split and HVAC services.</p>
+        </div>
+    </footer>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Norfolk Mini Splits",
+      "image": "https://via.placeholder.com/500x300.png?text=Norfolk+Mini+Splits+Logo",
+      "@id": "https://www.norfolkminisplits.com/",
+      "url": "https://www.norfolkminisplits.com/",
+      "telephone": "+18889189104",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[Your Street Address Here]",
+        "addressLocality": "Norfolk",
+        "addressRegion": "VA",
+        "postalCode": "23501",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.8508,
+        "longitude": -76.2859
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "priceRange": "$$",
+      "hasMap": "https://www.google.com/maps/place/Norfolk,+VA/",
+      "description": "Expert ductless mini split installation, repair, and maintenance services in Norfolk, VA. Your trusted HVAC partner for energy-efficient heating and cooling.",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "210"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23501"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23502"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23503"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23504"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23505"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23507"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23508"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23509"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23510"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23511"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23513"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23514"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23515"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23517"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23518"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23521"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23523"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23529"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Norfolk",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "23551"
+          }
+        }
+      ],
+      "serviceType": [
+        "Ductless Mini Split Installation",
+        "Ductless Mini Split Repair",
+        "Ductless Mini Split Maintenance",
+        "HVAC System Diagnostics",
+        "Air Conditioning Repair",
+        "Furnace Repair",
+        "Heat Pump Services",
+        "Indoor Air Quality Solutions",
+        "Thermostat Repair",
+        "Refrigerant Leak Detection",
+        "HVAC Noise Reduction",
+        "Ductwork Inspection",
+        "Insulation Assessment",
+        "Zoning System Installation",
+        "Emergency HVAC Services",
+        "Expansion Tank Installation",
+        "Commercial HVAC Services",
+        "Preventative Maintenance Plans",
+        "Energy Efficiency Audits",
+        "System Upgrades",
+        "Air Duct Cleaning",
+        "Boiler Repair & Maintenance",
+        "Evaporator Coil Cleaning & Repair",
+        "Condenser Unit Services",
+        "Humidifier & Dehumidifier Installation"
+      ]
+    }
+    </script>
+</body>
+</html>
+
+
+
